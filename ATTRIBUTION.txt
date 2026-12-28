@@ -1,0 +1,4 @@
+Design and illustrations: supplied Nexcent / Landify agency website Figma and PDF template (ODD assignment).
+Photographs: extracted from the supplied Figma template; original rights and terms remain applicable.
+Bootstrap 5.3.3 and Bootstrap Icons 1.11.3: MIT licences included in assets/vendor.
+Inter: font licence included in assets/fonts.
